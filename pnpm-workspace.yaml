@@ -42,4 +42,4 @@ allowBuilds:
   unix-dgram: false
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@1.3.0
-  vite-plus: 1.3.0
+  vite-plus: 1.5.1
