@@ -180,7 +180,7 @@ overrides:
   svgo@4.1.0>css-what: 8.1.0
 
 patchedDependencies:
-  '@mapbox/node-pre-gyp@2.0.3': 440e61b65f204003a4731923bd21eadc50071c3d0b5843b16e36086d83769b69
+  '@mapbox/node-pre-gyp@2.0.3': 0e51386acd640ff462b7c8e066c3b648e0cfe0c6dd1ec31566a6e30f5dd7afdd
 
 importers:
 
@@ -8155,7 +8155,7 @@ snapshots:
 
   '@lukeed/ms@2.0.2': {}
 
-  '@mapbox/node-pre-gyp@2.0.3(patch_hash=440e61b65f204003a4731923bd21eadc50071c3d0b5843b16e36086d83769b69)(supports-color@11.0.0)':
+  '@mapbox/node-pre-gyp@2.0.3(patch_hash=0e51386acd640ff462b7c8e066c3b648e0cfe0c6dd1ec31566a6e30f5dd7afdd)(supports-color@11.0.0)':
     dependencies:
       consola: 3.4.2
       detect-libc: 2.1.2
@@ -9963,7 +9963,7 @@ snapshots:
 
   '@vercel/nft@1.3.1(supports-color@11.0.0)':
     dependencies:
-      '@mapbox/node-pre-gyp': 2.0.3(patch_hash=440e61b65f204003a4731923bd21eadc50071c3d0b5843b16e36086d83769b69)(supports-color@11.0.0)
+      '@mapbox/node-pre-gyp': 2.0.3(patch_hash=0e51386acd640ff462b7c8e066c3b648e0cfe0c6dd1ec31566a6e30f5dd7afdd)(supports-color@11.0.0)
       '@rollup/pluginutils': 5.4.0
       acorn: 8.19.0
       acorn-import-attributes: 1.9.5(acorn@8.19.0)

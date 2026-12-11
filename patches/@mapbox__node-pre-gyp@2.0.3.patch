@@ -5,7 +5,7 @@ index 51839cc88eb07eaf57b484f52032f65abe0a50f9..d40bfbb9402de54152e4d5b48cf0c8a0
 @@ -64,14 +64,10 @@ function place_binary_authenticated(opts, targetDir, callback) {
          log.info('install', `unpacking ${entry.path}`);
        };
-
+ 
 -      dataStream.pipe(extract(targetDir, countExtractions))
 -        .on('error', (e) => {
 -          callback(e);
@@ -58,7 +58,7 @@ index 51839cc88eb07eaf57b484f52032f65abe0a50f9..d40bfbb9402de54152e4d5b48cf0c8a0
 @@ -168,11 +151,12 @@ function place_binary(uri, targetDir, opts, callback) {
      });
  }
-
+ 
 -function extract(to, onentry) {
 +function extract(input, to, onEntry) {
    return tar.extract({
@@ -69,7 +69,7 @@ index 51839cc88eb07eaf57b484f52032f65abe0a50f9..d40bfbb9402de54152e4d5b48cf0c8a0
 +    onEntry
    });
  }
-
+ 
 @@ -188,18 +172,13 @@ function extract_from_local(from, targetDir, callback) {
      extractCount += 1;
      log.info('install', 'unpacking ' + entry.path);
@@ -89,7 +89,7 @@ index 51839cc88eb07eaf57b484f52032f65abe0a50f9..d40bfbb9402de54152e4d5b48cf0c8a0
 -    .on('error', afterExtract);
 +  }, callback);
  }
-
+ 
  function do_build(gyp, argv, callback) {
 diff --git a/lib/package.js b/lib/package.js
 index 5a8a759affc327d8aa3db9bdbe2a19b004e14939..5edfc9e7599fdd35e1bd77a583d409538973c21c 100644
