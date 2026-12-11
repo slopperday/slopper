@@ -1,0 +1,2 @@
+# pnpm parses unified diffs; preserve LF and space-prefixed blank context on every OS.
+patches/*.patch text eol=lf whitespace=-blank-at-eol

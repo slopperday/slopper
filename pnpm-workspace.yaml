@@ -29,6 +29,11 @@ overrides:
   vite@*: "catalog:"
   # satori pulls fflate through an opentype beta; the font bytes are our own, but patched is patched.
   "fflate@<0.7.5": "0.7.5"
+  # These parents still declare affected ranges (GHSA-hqgx-p3r3-2cfg, GHSA-9j36-46c5-8qff).
+  "@mapbox/node-pre-gyp@2.0.3>tar": "8.1.7"
+  "@netlify/edge-bundler@16.1.3>tar": "8.1.7"
+  "css-select@6.0.0>css-what": "8.1.0"
+  "svgo@4.1.0>css-what": "8.1.0"
 peerDependencyRules:
   allowAny:
     - vite
@@ -43,3 +48,6 @@ allowBuilds:
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@1.3.0
   vite-plus: 1.3.0
+patchedDependencies:
+  # Keep native packaging compatible with tar 8 until node-pre-gyp supports it upstream.
+  "@mapbox/node-pre-gyp@2.0.3": patches/@mapbox__node-pre-gyp@2.0.3.patch
