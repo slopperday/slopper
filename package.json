@@ -31,7 +31,7 @@
     "@simplewebauthn/server": "^14.0.3",
     "@slopperday/analytics": "workspace:*",
     "aws4fetch": "^1.0.20",
-    "convex": "^1.46.0",
+    "convex": "^1.48.0",
     "cookie": "^2.0.1",
     "echarts": "^6.1.0",
     "isbot": "^5.2.2",
